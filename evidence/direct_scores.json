@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "method": "R1",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 7.632783294297951e-17
+  },
+  {
+    "id": 268,
+    "method": "R1",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 3.0531133177191805e-16
+  },
+  {
+    "id": 552,
+    "method": "R1",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 2.220446049250313e-16
+  },
+  {
+    "id": 830,
+    "method": "R1",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 1.0408340855860843e-16
+  },
+  {
+    "id": 1163,
+    "method": "R1",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 3.608224830031759e-16
+  },
+  {
+    "id": 1,
+    "method": "R2",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 1.7763568394002505e-15
+  },
+  {
+    "id": 268,
+    "method": "R2",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 3.552713678800501e-15
+  },
+  {
+    "id": 552,
+    "method": "R2",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 5.329070518200751e-15
+  },
+  {
+    "id": 830,
+    "method": "R2",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 3.552713678800501e-15
+  },
+  {
+    "id": 1163,
+    "method": "R2",
+    "top20": true,
+    "all_gold": true,
+    "max_abs_error": 1.7763568394002505e-15
+  }
+]

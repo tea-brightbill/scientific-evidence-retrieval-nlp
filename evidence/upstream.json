@@ -1,0 +1,26 @@
+[
+  {
+    "file": "README.md",
+    "git_blob": "b483bc1102536ce1e58b4a4794a567abb66d78f1"
+  },
+  {
+    "file": "doc/data.md",
+    "git_blob": "a176e6234751c0cfed277f44327b59d524d0b82e"
+  },
+  {
+    "file": "doc/evaluation.md",
+    "git_blob": "c90a885630aa00c1cf764866e24d33b60795d9b7"
+  },
+  {
+    "file": "LICENSE.md",
+    "git_blob": "18a738e109d7e3b28935a75d2134c5ccd602f403"
+  },
+  {
+    "file": "verisci/evaluate/lib/data.py",
+    "git_blob": "881a0e91eda3c853e35aa45c0d4dc76f404ccfa6"
+  },
+  {
+    "file": "verisci/evaluate/lib/metrics.py",
+    "git_blob": "e9b0b0ce40ff7a3ec4d43ffd3d302b6dd1acb6b5"
+  }
+]

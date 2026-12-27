@@ -1,0 +1,33 @@
+Study 07 | Scientific evidence retrieval | Computational verification
+
+Raw release, SQLite and direct lexical calculations
+Raw archive and SQLite agree 45952 {'train': {'cited': 919, 'documents': 564, 'alternatives': 957, 'indices': 1025}, 'dev': {'cited': 339, 'documents': 209, 'alternatives': 338, 'indices': 366}}
+Independent counters OK [1, 268, 552, 830, 1163] 5.329070518200751e-15
+
+Unscaled parameter checks
+Raw-scale linear checks OK. Pairs 1594 sentences 14080 annotated signs 209 max discrepancy 2.6645352591003757e-15
+
+Upstream SciFact scorer
+AllenAI score agreement            sentence_selection  sentence_label  abstract_label_only  abstract_rationalized
+precision            0.290389        0.192229             0.453988               0.411043
+recall               0.387978        0.256831             0.354067               0.320574
+f1                   0.332164        0.219883             0.397849               0.360215
+
+Offline reconstruction
+Design OK 809 188 300 247
+All full-rank permutations and fusion OK 12439200 ranks and 120 summaries
+Localization, alternate sets, A-D, official metrics and exclusive attribution OK {'no_annotation': 112, 'candidate': 24, 'NEI': 28, 'polarity': 34, 'selection': 20, 'success': 67, 'retrieval': 15}
+All confusion matrices, F1, Brier, log loss, ECE, selective risk, AURC and thresholds OK
+Verified 28 contrasts and all corresponding 2,000-draw distributions
+Offline reconstruction passed. Source acquisition and model inference are separate checks.
+
+PDF and HTML comparison
+PASS. Pages 20 text blocks 596 identical figures 8 matching URLs 17
+
+Disconnected browser QA
+Report 1366 [ 20, true, 8, true ]
+Atlas OK 1366 300 claims, 8 methods, available stages, 4 policies, 5 depths, multi-set display, navigation, no overflow or network requests
+Report 390 [ 20, true, 8, true ]
+Atlas OK 390 300 claims, 8 methods, available stages, 4 policies, 5 depths, multi-set display, navigation, no overflow or network requests
+
+These are local checks of the specified computations. No hidden test evaluation, independent peer review or clinical validation is implied.

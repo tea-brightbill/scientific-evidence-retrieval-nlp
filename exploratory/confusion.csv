@@ -1,0 +1,7 @@
+rule,reference,SUPPORT,CONTRADICT,NEI
+raw,SUPPORT,86,25,13
+raw,CONTRADICT,32,22,10
+raw,NEI,33,12,67
+calibrated,SUPPORT,85,7,32
+calibrated,CONTRADICT,38,6,20
+calibrated,NEI,23,4,85

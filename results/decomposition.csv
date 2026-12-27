@@ -1,0 +1,4 @@
+stratum,n,positive,accuracy,grounded,hit,localized,A,B,C,D,any_signed,emitted_correct_doc,correct,retrieval,selection,candidate,NEI,polarity,success
+all,300,188,0.5866666666667,0.5066666666667,173,153,129,110,118,105,117,74,91,15,20,24,28,34,67
+disjoint,104,64,0.5769230769231,0.5096153846154,62,54,51,45,49,44,48,27,33,2,8,9,11,8,26
+linked,196,124,0.5918367346939,0.5051020408163,111,99,78,65,69,61,69,47,58,13,12,15,17,26,41

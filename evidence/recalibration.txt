@@ -1,0 +1,23 @@
+Study 07 v1.0 | Post-protocol exploratory verification
+
+raw correct 175 signed 210 joint 79 strict 146 
+calibrated correct 176 signed 163 joint 67 strict 152 
+Transitions, 12 selective strata, frozen evidence, classification and probability metrics agree.
+All 10,000 paired deltas and five percentile intervals agree. Undefined 0 
+Independent R audit passed. R 4.3.3 jsonlite 2.0.0
+
+AllenAI abstract label + rationale agreement [{'rule': 'raw', 'precision': 0.3761904761904762, 'recall': 0.37799043062200954, 'f1': 0.37708830548926014}, {'rule': 'calibrated', 'precision': 0.4110429447852761, 'recall': 0.32057416267942584, 'f1': 0.3602150537634408}]
+
+PASS. Pages 20 text blocks 596 identical figures 8 matching URLs 17
+PASS. Pages 4 text blocks 313 identical figures 1 matching URLs 0
+
+Report 1366 [ 20, true, 8, true ]
+Supplement 1366 [ 4, true, 1, true ]
+Paired display 1366 300/300 labels, all changes, 31 reversals, 13 on true contradictions, 47 to NEI, 222 fixed, combined and empty filters OK
+Atlas OK 1366 300 claims, 8 methods, available stages, 4 policies, 5 depths, multi-set display, navigation, no overflow or network requests
+Report 390 [ 20, true, 8, true ]
+Supplement 390 [ 4, true, 1, true ]
+Paired display 390 300/300 labels, all changes, 31 reversals, 13 on true contradictions, 47 to NEI, 222 fixed, combined and empty filters OK
+Atlas OK 390 300 claims, 8 methods, available stages, 4 policies, 5 depths, multi-set display, navigation, no overflow or network requests
+
+All 28 original result files, eight original figures, the protocol and the registration receipt match the accepted SHA-256 ledger. These checks reuse frozen outputs. No fitting, embedding, search or new sampling was performed.

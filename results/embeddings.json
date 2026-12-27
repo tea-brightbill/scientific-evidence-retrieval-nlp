@@ -1,0 +1,26 @@
+[
+  {
+    "type": "claims",
+    "n": 1109,
+    "truncated": 0,
+    "seconds": 7.3636167999356985,
+    "cpu": 14.109375,
+    "bytes": 1703424
+  },
+  {
+    "type": "documents",
+    "n": 5183,
+    "truncated": 3681,
+    "seconds": 553.4006453000475,
+    "cpu": 1070.1875,
+    "bytes": 7961088
+  },
+  {
+    "type": "sentences",
+    "n": 45952,
+    "truncated": 7,
+    "seconds": 757.5190019998699,
+    "cpu": 1448.875,
+    "bytes": 70582272
+  }
+]

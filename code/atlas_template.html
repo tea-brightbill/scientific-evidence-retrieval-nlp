@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>Evidence atlas | SciFact • Study 07 v1.0</title>
+<style>
+:root{--ink:#102f41;--dim:#526779;--teal:#006963;--focus:#d77131;--line:#d1dfe1;--mist:#eef5f3;--paper:#fcfdfb;--alert:#963b1e}
+*{box-sizing:border-box}body{margin:0;background:#f0f3f3;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:var(--ink);color:white;border-top:6px solid #55cfc1}header div,main,footer{max-width:1210px;margin:auto;padding:1.25rem clamp(.9rem,3vw,2rem)}
+header div,.spread{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
+h1,h2,h3,p{margin:0}h1,h2{font:700 2.25rem/1.15 Georgia,serif}h2{font-size:1.62rem}h3{font-size:1.05rem}p+p,article+article{margin-top:.6rem}
+.eyebrow,.tag,small{font-size:.77rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase}header .eyebrow{color:#87e5da}
+small,.dim,footer{color:var(--dim)}.dim,footer{font-size:.9rem}a{color:var(--teal)}nav{display:flex;gap:.4rem;flex-wrap:wrap}nav a{color:#e9f8f6;font-weight:650;padding:.45rem .6rem;text-underline-offset:5px}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;align-items:start}
+.panel,article{border-radius:.7rem;border:1px solid var(--line);background:var(--paper);padding:clamp(.85rem,2vw,1.35rem);min-width:0}
+main>*+*{margin-top:1rem}.panel>*+*,article>*+*,section>*+*{margin-top:.87rem}
+.controls{display:flex;flex-flow:row wrap;align-items:end;gap:.7rem 1rem}.controls label{flex:1 1 9.5rem;min-width:0}label{color:var(--dim);font-weight:650;font-size:.86rem}
+input,select,button{background:white;color:var(--ink);font:inherit;padding:.55rem .5rem;border:1px solid #8ca5ab;border-radius:.38rem;max-width:100%;min-height:42px}
+input,select{display:block;width:100%;margin-top:.3rem;font-size:1rem}select,button,summary{cursor:pointer}button{font-weight:650;color:var(--teal)}button:hover,button[aria-pressed=true]{background:var(--teal);color:white}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.reading{background:#fff;border-top:4px solid var(--teal)}#claim{font:500 clamp(1.4rem,2vw,1.88rem)/1.35 Georgia,serif;overflow-wrap:anywhere}
+.tag{display:inline-block;color:var(--teal);background:#dcf1ec;padding:.25rem .55rem;border-radius:.28rem;letter-spacing:.025em}.warn{color:var(--alert);background:#fae7dc}.warntext{color:var(--alert)}
+.pair,.ranks{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}.pair>div,.ranks>div{background:var(--mist);border-radius:.5rem;padding:.68rem;min-width:0}.pair b{display:block;font-size:1.1rem}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:.9rem}td,th{border-bottom:1px solid var(--line);padding:.48rem .4rem;white-space:nowrap}th:first-child,td:first-child{text-align:left}thead{color:var(--dim)}.ok{background:#dff2ec;color:#00594f}button.doc{padding:0 .3rem;min-height:28px;border-color:transparent;text-decoration:underline;background:transparent;color:inherit}
+button.doc:hover{text-decoration-thickness:3px}.ranks table{font-size:.86rem}.ranks td,.ranks th{padding:.33rem .17rem}
+.scale{background:#e1eaeb;border-radius:2px;overflow:hidden;height:.73rem}.scale span{display:block;background:var(--teal);height:100%}.bar{display:grid;grid-template-columns:8rem 1fr 3.6rem;align-items:center;gap:.55rem;font-size:.88rem;margin:.48rem 0}.bar b{text-align:right}.stack{display:flex;gap:.35rem;flex-wrap:wrap}
+#decision{border-left:4px solid var(--teal);background:var(--mist);padding:.7rem 1rem}details{border-top:1px solid var(--line);padding-top:1rem}summary{color:var(--teal);font-weight:bold}
+details p{margin-top:.8rem}.index{display:inline-block;border:1px solid #adc4c7;padding:.2rem .52rem;margin:.14rem;border-radius:.34rem;background:white;color:var(--ink)}
+.index.ok{background:#d6eee7;border-color:#168277}.stages{display:flex;gap:.38rem;flex-wrap:wrap}.stages span{font-size:.84rem;border:1px solid var(--line);padding:.4rem .5rem;border-radius:.4rem}
+footer{padding-bottom:2rem}a{overflow-wrap:anywhere}[hidden]{display:none!important}
+.triple{grid-template-columns:repeat(3,minmax(0,1fr))}.triple b{overflow-wrap:anywhere}.triple .moved{background:#fae7dc;color:#823419}#change{font-size:.94rem}#browse .controls label:has(#change){flex-grow:1.7}@media(min-width:901px) and (max-width:1050px){.triple{grid-template-columns:1fr 1fr}.triple>div:first-child{grid-column:1/-1}}@media(max-width:900px){.grid{grid-template-columns:1fr}.ranks{gap:.7rem}}
+@media(max-width:610px){#browse .spread label{order:-1;flex-basis:100%!important}#prev,#next{flex:1}.ranks,.pair{grid-template-columns:1fr}header div{padding-bottom:.7rem}nav a{font-size:.88rem;padding:.4rem .3rem}.bar{grid-template-columns:7rem 1fr 3.6rem}h1{font-size:2rem}.controls label{flex:1 1 100%}}
+</style></head>
+<body><header id="top"><div><section><span class="eyebrow">Study 07 &nbsp; / &nbsp; SciFact &nbsp; · &nbsp; v1.0</span><h1>Evidence atlas</h1></section><nav><a href="#browse">Claims</a><a href="#papers">Rankings</a><a href="#evidence">Sentences</a><a href="#aggregate">Benchmark</a></nav></div></header>
+<main><div class="spread"><p class="dim">Precomputed results for 300 development claims. No live inference. Claims can be false and provide no medical guidance.</p><span class="tag">Offline</span></div>
+<section class="panel" id="browse"><div class="controls"><label>Search text or ID<input type="search" id="search" autocomplete="off" placeholder="Search 300 claims"></label>
+<label>First outcome<select id="filter"></select></label><label>Reference<select id="label"></select></label><label>Recalibration<select id="change"></select></label><label>Confidence rule<select id="policy"></select></label></div>
+<div class="spread"><button id="prev" aria-label="Previous claim">← Back</button><label style="flex:1;min-width:8rem">Claim<select id="choose"></select></label><button id="next" aria-label="Next claim">Next →</button></div>
+<p id="count" class="dim" aria-live="polite"></p></section>
+<div id="detail"><div class="grid"><article class="reading"><div class="spread"><span class="eyebrow" id="cid"></span><span class="tag" id="stratum"></span></div><p id="claim"></p>
+<div id="truth" class="pair triple"></div><p class="dim" id="contrast"></p><div id="outcome"></div><div class="stages" id="stages"></div><p class="dim" id="why"></p>
+<p class="dim">NEI means that SciFact recorded no evidence for this claim. Withholding a decision is a separate action.</p></article>
+<article><div class="spread"><h2>Calibrated confidence</h2><span id="accept"></span></div><div id="prob"></div>
+<div id="decision"></div><p id="reason" class="dim"></p><p class="dim">Probabilities estimate benchmark labels. A correct label can still lack a complete rationale.</p></article></div>
+<div class="grid" style="margin-top:1rem">
+<section class="panel" id="papers"><h2>Document rankings</h2><p class="dim">Compare the top 20 by method. A check mark identifies an annotated paper. Other papers may be unjudged. Scores use different scales.</p>
+<div class="controls"><label>Left method<select id="left"></select></label><label>Right method<select id="right"></select></label></div>
+<p id="ranknote" class="dim"></p><div class="ranks" id="ranked"></div></section>
+<section class="panel" id="evidence"><h2>Evidence sentences</h2><p class="dim">The pipeline ranks sentences within the first five hybrid papers. Additional annotated papers appear here for oracle comparison only.</p>
+<label style="display:block">SciFact document ID<select id="paper"></select></label>
+<div id="docinfo"></div><h3>Annotated alternatives</h3><div id="reference"></div>
+<h3>Top sentences in score order</h3><div class="scroll" id="sent"></div>
+<p class="dim">Indices start at 0. Highlighted indices belong to an annotated set. A complete match requires every index from at least one alternative. The final system uses logistic selection.</p>
+<div id="docstatus" aria-live="polite"></div><details><summary>Read a source locally</summary><p>Download the official SciFact release as described in the repository. After intake, run the following command from the project folder.</p><p><code id="lookup"></code></p><p>The archive omits article text. The ID identifies a record in the SciFact corpus. A sentence index refers to the supplied abstract segmentation.</p></details>
+<details><summary>What the comparisons mean</summary><p id="compare"></p><p>A and B supply the evidence documents. C and D require retrieval. A and C supply annotated sentences. B and D use the selector. Each diagnostic asks whether any qualifying paper had the correct forced sign. The deployed system must choose one and can assign NEI.</p></details></section></div></div>
+<section id="aggregate" class="panel"><div class="spread"><h2>Benchmark overview</h2><span class="tag">Full development split</span></div>
+<p class="dim">The filters above change the examples only. These summaries always use the complete eligible population.</p>
+<div class="grid"><section><h3>Mean fraction of annotated documents found</h3><label style="display:block">Depth<select id="depth"><option>1</option><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>
+<div id="bars"></div><p class="dim">188 evidence-positive claims, weighted equally. A hit requires only one document.</p>
+<div id="retmetrics" class="scroll"></div></section>
+<section><h3>First outcome among 188 eligible claims</h3><div id="breakdown"></div><h3>Confidence rule among 300 claims</h3><div id="sel" class="scroll"></div><p class="dim">Strict accuracy requires a complete correctly signed return for a positive claim or an NEI decision on an unannotated claim. Nominal coverage is set on training predictions.</p>
+<h3>Official scoring</h3><div id="metric" class="scroll"></div></section></div>
+</section></main>
+<footer><div class="spread"><b>Research portfolio &nbsp; / &nbsp; Study 07</b><a href="#top">Back to top ↑</a></div>
+<p>Claim text and adapted reference annotations from <a href="https://github.com/allenai/scifact">SciFact, Wadden et al. (2020), Allen Institute for AI</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Derived from the SciFact S2ORC index available under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>. No endorsement. External attribution links are optional.</p></footer>
+<script id="payload" type="application/json">__PAYLOAD__</script><script>
+'use strict';
+const $=s=>document.getElementById(s), data=JSON.parse($('payload').textContent), all=data.items,labels=['Support','Contradict','NEI'],
+st={retrieval:'Retrieval miss',selection:'Incomplete set',candidate:'Candidate choice',NEI:'NEI on evidence',polarity:'Wrong sign',success:'Joint success',no_annotation:'No annotation'},
+explain={retrieval:'None of the annotated papers appears in the first five hybrid results.',selection:'An annotated paper was retrieved. The selector did not recover any full alternative.',candidate:'Another candidate contained a full set. The chosen paper and indices did not.',NEI:'The candidate included a full set, but the model returned no signed paper.',polarity:'The emitted paper includes a full set with the opposite relationship.',success:'The emitted paper has a complete annotated rationale and the correct sign.',no_annotation:'No annotated document is available. This claim always counts in three-way scoring. A signed return also enters official precision.'},
+methods={R0:'Overlap',R1:'Word TF-IDF',R2:'BM25',R2split:'Split BM25',R3:'Character',R4:'LSA',R5:'MiniLM',R6:'Hybrid'},
+pct=x=>(100*x).toFixed(1)+'%',pill=(s,warning=false)=>'<span class="tag '+(warning?'warn':'')+'">'+s+'</span>',
+table=(h,rows)=>'<table><thead><tr>'+h.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(a=>'<tr>'+a.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>').join('')+'</tbody></table>',
+bar=(label,v,show=pct(v))=>'<div class="bar"><span>'+label+'</span><div class="scale"><span style="width:'+v*100+'%"></span></div><b>'+show+'</b></div>';
+function options(id,items,sel){const e=$(id);e.replaceChildren(...items.map(([v,l])=>new Option(l,v)));if(sel!==undefined)e.value=String(sel)}
+options('change',[['all','All decisions'],['changed','Changed'],['cs','Contradict → Support'],['nei','Signed → NEI'],['same','Unchanged']]);
+options('filter',[['all','All outcomes'],...Object.entries(st)]);
+options('label',[['all','All labels'],...labels.map((t,i)=>[i,t])]);
+options('policy',data.select.map(a=>[a.target,a.target==='100'?'Accept all':'Nominal '+a.target+'%']),75);
+for(const k of ['left','right'])options(k,Object.entries(methods),k==='left'?'R2':'R6');
+let filtered=[],current=null;
+function refresh(){
+ const q=$('search').value.toLocaleLowerCase().trim(),f=$('filter').value,l=$('label').value;
+ const change=$('change').value;
+ const matched=a=>({all:true,changed:a.rawDecision!==a.pred,cs:a.rawDecision===1&&a.pred===0,nei:a.rawDecision!==2&&a.pred===2,same:a.rawDecision===a.pred})[change];
+ filtered=all.filter(a=>matched(a)&&(f==='all'||a.stage===f)&&(l==='all'||a.y===Number(l))&&(!q||String(a.id)===q||a.text.toLowerCase().includes(q)));
+ $('detail').hidden=!filtered.length;
+ $('prev').disabled=$('next').disabled=filtered.length<2;
+ options('choose',filtered.map(a=>[a.id,'#'+a.id+' · '+a.text.slice(0,80)]));
+ if(filtered.includes(current))$('choose').value=String(current.id);
+ if(filtered.length)render();else $('count').textContent='No matching claims. Clear the search or change a filter.';
+}
+function render(){
+ current=filtered[$('choose').selectedIndex];const a=current;
+ $('count').textContent=($('choose').selectedIndex+1)+' of '+filtered.length+' matching claims';
+ $('cid').textContent='SciFact claim #'+a.id;$('claim').textContent=a.text;
+ $('stratum').textContent=a.stratum==='linked'?'Training link':'No training link';
+ $('truth').innerHTML='<div><small>Reference</small><b>'+labels[a.y]+'</b></div><div><small>Raw</small><b>'+labels[a.rawDecision]+'</b></div><div class="'+(a.rawDecision!==a.pred?'moved':'')+'"><small>Calibrated</small><b>'+labels[a.pred]+'</b></div>';
+ $('contrast').textContent=(a.rawDecision!==a.pred?'Changed':'Unchanged')+' before abstention. The raw comparison is exploratory. The outcome and confidence rule use the calibrated decision.';
+ $('outcome').innerHTML=pill(st[a.stage],a.stage!=='success'&&a.stage!=='no_annotation')+' '+pill(a.pred===a.y?'Label correct':'Label error',a.pred!==a.y);
+ $('why').textContent=explain[a.stage];
+ $('stages').innerHTML=a.y===2?'':[['Paper in five',a.hit],['Set in five',a.localized],['Chosen set',a.chosen_complete],['Joint',a.success]].map(([l,v])=>'<span class="'+(v?'ok':'warntext')+'">'+(v?'✓ ':'× ')+l+'</span>').join('');
+ $('prob').innerHTML=a.p.map((p,i)=>bar(labels[i],p)).join('');
+ policy();rankings();
+ options('paper',a.docs.map((b,j)=>[b.doc,(j<5?'R6 #'+(j+1):'Oracle only')+' · '+b.doc+(b.doc===a.document?' · chosen':'')+(b.doc in a.gold?' ✓':'')]),a.document);
+ showpaper();
+ $('compare').textContent=a.y===2?'Outside the 188-claim comparison.':['A','B','C','D'].map(k=>k+' '+(a[k]?'yes':'no')).join('  /  ');
+}
+function policy(){
+ const a=current,t=data.select.find(s=>s.target===$('policy').value),ok=a.confidence>=Number(t.threshold);
+ $('accept').innerHTML=pill(ok?'Accept':'Withhold',!ok);
+ $('decision').textContent=(ok?'Retain '+labels[a.pred]:'Abstain')+' · confidence '+pct(a.confidence)+' · cutoff '+pct(t.threshold);
+ $('reason').textContent='At full coverage, '+(a.pred===2?'no paper is emitted. The leading candidate is ':'the model emits ')+a.document+' (hybrid rank '+a.chosen_rank+').';
+}
+function rankings(){
+ let a=current,parts=[];
+ $('ranked').innerHTML=['left','right'].map(id=>{
+ let name=$(id).value,r=a.rank[name];
+ parts.push(methods[name]+' · '+(Object.keys(r.g).length?'annotated ranks '+Object.values(r.g).sort((x,y)=>x-y).join(', '):'no annotated rank'));
+ return '<div class="scroll"><b>'+methods[name]+'</b><table><thead><tr><th>#</th><th>Document</th><th>Score</th></tr></thead><tbody>'+r.d.map((d,i)=>{
+ const yes=d in a.gold,available=a.docs.some(b=>b.doc===d);
+ return '<tr class="'+(yes?'ok':'')+'"><td>'+(i+1)+'</td><td>'+(yes?'✓ ':'')+(available?'<button class="doc" data-id="'+d+'">'+d+'</button>':d)+'</td><td>'+r.s[i].toFixed(4)+'</td></tr>'}).join('')+'</tbody></table></div>'
+ }).join('');
+ $('ranknote').textContent=parts.join('   /   ')+'. Underlined IDs open available sentence results.';
+}
+function showpaper(){
+ const a=current,d=Number($('paper').value),b=a.docs.find(b=>b.doc===d),rr=a.gold[d]||[],u=rr.flat();
+ const chip=x=>'<span class="index '+(u.includes(x)?'ok':'')+'">'+x+'</span>';
+ $('docinfo').innerHTML='<p>Forced sign on selected text &nbsp;'+pill(labels[Number(b.l<0)])+'</p><p class="dim">This pair decision precedes claim calibration. '+(rr.length?'Reference relationship is '+labels[a.y]+'.':'No signed reference for this pair.')+'</p>';
+ $('reference').innerHTML=rr.length?rr.map(s=>s.map(chip).join('')).join(' or '):'<p class="dim">No annotated set for this document.</p>';
+ $('sent').innerHTML=table(['Selector','Indices','Full set'],b.ranks.map((r,j)=>{const top=r.slice(0,3);return [['Overlap','TF-IDF','BM25','MiniLM','Logistic'][j],top.map(chip).join(''),rr.length?(rr.some(s=>s.every(x=>top.includes(x)))?'Yes':'No'):'—']}));
+ $('docstatus').textContent=d===a.document?(a.pred===2?'Leading candidate, no signed return.':'Chosen for the full-coverage prediction.'):'Comparison document only.';
+ $('lookup').textContent='python code/lookup.py '+d;
+}
+function aggregate(){
+ const rows=data.ret.filter(a=>a.k===$('depth').value);
+ $('bars').innerHTML=rows.map(a=>bar(methods[a.method],a.recall)).join('');
+ $('retmetrics').innerHTML=table(['Method','Any','All','nDCG'],rows.map(a=>[methods[a.method],pct(a.hit),pct(a.all_found),Number(a.ndcg).toFixed(3)]));
+ $('breakdown').innerHTML=Object.keys(st).slice(0,6).map(k=>bar(st[k],data.dec[k]/188,data.dec[k])).join('');
+ $('sel').innerHTML=table(['Target','Kept','Accuracy','Strict'],data.select.map(a=>[a.target+'%',a.n,pct(a.accuracy),pct(a.grounded)]));
+ $('metric').innerHTML=table(['Criterion','P','R','F1'],Object.entries(data.off).map(([k,v])=>[({abstract_label:'Paper + label',abstract_rationalized:'Paper + label + set',sentence_selection:'Sentence',sentence_label:'Sentence + label'})[k],...[v.precision,v.recall,v.f1].map(pct)]));
+}
+$('search').oninput=refresh;$('filter').onchange=$('label').onchange=$('change').onchange=refresh;$('choose').onchange=render;
+$('policy').onchange=()=>{if(current)policy()};$('depth').onchange=aggregate;
+$('left').onchange=$('right').onchange=()=>{if(current)rankings()};$('paper').onchange=showpaper;
+$('ranked').onclick=e=>{if(e.target.dataset.id){$('paper').value=e.target.dataset.id;showpaper();$('paper').focus()}};
+for(const [id,v] of [['prev',-1],['next',1]])$(id).onclick=()=>{$('choose').selectedIndex=($('choose').selectedIndex+v+filtered.length)%filtered.length;render()};
+refresh();aggregate();
+</script></body></html>

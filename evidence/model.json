@@ -1,0 +1,34 @@
+{
+  "id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 10502,
+      "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "git_blob": "44af2e3b0fa3a0b6239e48422972bf755f28fde0",
+      "acquired_utc": "2026-12-27T03:14:22.046022+00:00"
+    },
+    {
+      "file": "config.json",
+      "bytes": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "git_blob": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00",
+      "acquired_utc": "2026-12-27T03:14:23.184523+00:00"
+    },
+    {
+      "file": "onnx/model.onnx",
+      "bytes": 90405214,
+      "sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "git_blob": "7d35d33d315a1ce897ce7cca38d42234e1d55add",
+      "acquired_utc": "2026-12-27T03:14:34.883467+00:00"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "git_blob": "cb202bfe2e3c98645018a6d12f182a434c9d3e02",
+      "acquired_utc": "2026-12-27T03:14:23.918477+00:00"
+    }
+  ]
+}

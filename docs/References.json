@@ -1,0 +1,70 @@
+[
+  [
+    "Wadden et al. (2020). Fact or Fiction: Verifying Scientific Claims. EMNLP.",
+    "https://aclanthology.org/2020.emnlp-main.609/"
+  ],
+  [
+    "Allen Institute for AI. SciFact data, attribution and annotation format.",
+    "https://github.com/allenai/scifact/blob/68b98a56d93e0f9da0d2aab4e6c3294699a0f72e/doc/data.md"
+  ],
+  [
+    "Allen Institute for AI. Evaluation definitions and implementation.",
+    "https://github.com/allenai/scifact/blob/68b98a56d93e0f9da0d2aab4e6c3294699a0f72e/verisci/evaluate/lib/metrics.py"
+  ],
+  [
+    "Wadden et al. (2022). MultiVerS. Findings of NAACL.",
+    "https://aclanthology.org/2022.findings-naacl.6/"
+  ],
+  [
+    "Wadden et al. (2022). SciFact-Open. Findings of EMNLP, Table 5.",
+    "https://aclanthology.org/2022.findings-emnlp.347/"
+  ],
+  [
+    "Manning, Raghavan & Schütze (2008). Introduction to Information Retrieval, §6.2.2.",
+    "https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C/scoring-term-weighting-and-the-vector-space-model/A070D07ACCDBF9934E8B5A4CE38E6258"
+  ],
+  [
+    "Robertson & Zaragoza (2009). The Probabilistic Relevance Framework: BM25 and Beyond.",
+    "https://doi.org/10.1561/1500000019"
+  ],
+  [
+    "Reimers & Gurevych (2019). Sentence-BERT. EMNLP-IJCNLP.",
+    "https://aclanthology.org/D19-1410/"
+  ],
+  [
+    "Karpukhin et al. (2020). Dense Passage Retrieval. EMNLP.",
+    "https://aclanthology.org/2020.emnlp-main.550/"
+  ],
+  [
+    "Sentence Transformers. all-MiniLM-L6-v2 model card and training sources.",
+    "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md"
+  ],
+  [
+    "Cormack, Clarke & Büttcher (2009). Reciprocal rank fusion. SIGIR.",
+    "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf"
+  ],
+  [
+    "Williams, Nangia & Bowman (2018). Multi-Genre Natural Language Inference. NAACL.",
+    "https://aclanthology.org/N18-1101/"
+  ],
+  [
+    "Beltagy, Lo & Cohan (2019). SciBERT. EMNLP-IJCNLP.",
+    "https://aclanthology.org/D19-1371/"
+  ],
+  [
+    "Lewis et al. (2020). Retrieval-Augmented Generation. NeurIPS.",
+    "https://papers.nips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"
+  ],
+  [
+    "Guo et al. (2017). On Calibration of Modern Neural Networks. ICML.",
+    "https://proceedings.mlr.press/v70/guo17a.html"
+  ],
+  [
+    "Geifman & El-Yaniv (2017). Selective Classification for Deep Neural Networks. NeurIPS.",
+    "https://papers.nips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html"
+  ],
+  [
+    "Buckley & Voorhees (2004). Retrieval evaluation with incomplete information. SIGIR.",
+    "https://doi.org/10.1145/1008992.1009000"
+  ]
+]

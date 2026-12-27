@@ -1,0 +1,5 @@
+reference,n,correct_retained,correct_lost,corrected,wrong_changed,wrong_same,changed,support_to_contradict,contradict_to_support,to_NEI,from_NEI,NEI_transitions
+SUPPORT,124,72,14,13,5,20,32,0,13,19,0,19
+CONTRADICT,64,6,16,0,7,35,23,0,13,10,0,10
+NEI,112,67,0,18,5,22,23,0,5,18,0,18
+ALL,300,145,30,31,17,77,78,0,31,47,0,47
